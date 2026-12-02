@@ -161,7 +161,7 @@ object SlideRenderer {
                 FrameLayout.LayoutParams.MATCH_PARENT
             )
             setPadding(sidePad, topPad, sidePad, bottomPad)
-            gravity = Gravity.CENTER_VERTICAL
+            this.gravity = Gravity.CENTER_VERTICAL
         }
 
         fun textView(sp: Float, bold: Boolean, color: Int, lineMult: Float): TextView =
@@ -202,7 +202,7 @@ object SlideRenderer {
             ).apply {
                 topMargin = dp(context, 6f)
                 bottomMargin = dp(context, 6f)
-                if (centered || align == Align.CENTER) gravity = Gravity.CENTER_HORIZONTAL
+                if (centered || align == Align.CENTER) this.gravity = Gravity.CENTER_HORIZONTAL
             }
             setBackgroundColor(theme.goldColor)
         }
@@ -246,14 +246,14 @@ object SlideRenderer {
                     LinearLayout.LayoutParams.MATCH_PARENT,
                     LinearLayout.LayoutParams.MATCH_PARENT
                 )
-                gravity = Gravity.CENTER_VERTICAL
+                this.gravity = Gravity.CENTER_VERTICAL
             }
             val textCol = LinearLayout(context).apply {
                 orientation = LinearLayout.VERTICAL
                 layoutParams = LinearLayout.LayoutParams(
                     0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f
                 )
-                gravity = Gravity.CENTER_VERTICAL
+                this.gravity = Gravity.CENTER_VERTICAL
             }
             textCol.addView(bodyHolder)
             val divider = View(context).apply {
@@ -311,14 +311,14 @@ object SlideRenderer {
                 Gravity.BOTTOM
             )
             setPadding(sidePad, 0, sidePad, (widthDp * 0.03f * sizeScale).toInt())
-            gravity = Gravity.CENTER_VERTICAL
+            this.gravity = Gravity.CENTER_VERTICAL
         }
         val footColor = withAlpha(theme.textColor, 0.75f)
         val footLeft = textView(footSize, false, footColor, 1.4f).apply { text = "TECHTONICPK" }
         val footMid = textView(footSize, false, footColor, 1.4f).apply {
             text = deck.title
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-            gravity = Gravity.CENTER
+            this.gravity = Gravity.CENTER
         }
         val footPage = textView(footSize, false, footColor, 1.4f).apply {
             text = "${index + 1} / $total"
