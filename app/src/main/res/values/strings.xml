@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SlideTwin</string>
+
+    <string name="deck_title_hint">Deck title</string>
+    <string name="prev">Previous</string>
+    <string name="next">Next</string>
+    <string name="add_slide">Add slide</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="delete">Delete</string>
+    <string name="move_back">Move back</string>
+    <string name="move_forward">Move forward</string>
+    <string name="stage_hint">Edit the title and text below — the slide updates as you type.</string>
+    <string name="thumb_hint">Tap any slide to open it.</string>
+
+    <string name="layout_label">Layout</string>
+    <string name="lay_title">Title</string>
+    <string name="lay_bullets">Bullets</string>
+    <string name="lay_text">Text</string>
+
+    <string name="title_label">Title</string>
+    <string name="title_hint">Slide title</string>
+    <string name="body_label">Text / bullets (one point per line)</string>
+    <string name="body_hint">Write here…</string>
+    <string name="hint_title">Big title, subtitle below.</string>
+    <string name="hint_bullets">One point per line.</string>
+    <string name="hint_text">Write a paragraph — long lines shrink to fit.</string>
+
+    <string name="text_size">Text size</string>
+    <string name="font_percent">%1$d%%</string>
+    <string name="align_label">Align</string>
+    <string name="align_right">Right</string>
+    <string name="align_center">Center</string>
+    <string name="align_left">Left</string>
+
+    <string name="photo_label">Photo (optional)</string>
+    <string name="pick_photo">Pick photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="swap_photo">Swap sides</string>
+
+    <string name="theme_label">Theme</string>
+    <string name="theme_green">Official green</string>
+    <string name="theme_navy">Deep navy</string>
+    <string name="theme_light">Clean white</string>
+    <string name="theme_gold">Dark Gold</string>
+    <string name="theme_teal">Teal Institutional</string>
+    <string name="theme_maroon">Maroon Official</string>
+    <string name="theme_charcoal">Charcoal Professional</string>
+    <string name="theme_academic">Academic Blue</string>
+
+    <string name="slide_lang_label">Slide language / direction</string>
+    <string name="lang_urdu">Urdu (right to left)</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="lang_urdu_short">Urdu</string>
+    <string name="lang_english_short">English</string>
+    <string name="ui_lang_label">App language</string>
+
+    <string name="saving">Saving…</string>
+    <string name="saved">Saved — %1$s</string>
+    <string name="save_failed">Could not save.</string>
+    <string name="page_counter">%1$d of %2$d</string>
+
+    <string name="sample_hint">Sample deck (Suthra Punjab) figures are from official statements and newspapers (Nov 2026). The deck autosaves on your phone.</string>
+    <string name="del_confirm">Delete this slide?</string>
+    <string name="sample_confirm">Load the sample deck (Suthra Punjab)? Your current deck will be replaced.</string>
+    <string name="sample_en_confirm">Load the English sample deck (Suthra Punjab)? Your current deck will be replaced.</string>
+    <string name="new_confirm">Create a new empty deck? Your current deck will be replaced.</string>
+    <string name="sample_deck">Load sample deck</string>
+    <string name="sample_en_deck">English Sample</string>
+    <string name="new_deck">New deck</string>
+    <string name="new_deck_title">New deck</string>
+    <string name="new_slide_title">New title</string>
+    <string name="new_slide_body">First point\nSecond point</string>
+
+    <string name="footer_text">powered by TECHTONICPK (03200989317)</string>
+</resources>

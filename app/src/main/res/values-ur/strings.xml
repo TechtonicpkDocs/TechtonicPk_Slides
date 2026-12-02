@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SlideTwin</string>
+
+    <string name="deck_title_hint">ڈیک کا عنوان</string>
+    <string name="prev">پچھلی</string>
+    <string name="next">اگلی</string>
+    <string name="add_slide">سلائیڈ شامل کریں</string>
+    <string name="duplicate">نقل بنائیں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="move_back">پیچھے</string>
+    <string name="move_forward">آگے</string>
+    <string name="stage_hint">سرخی اور متن نیچے لکھیں — سلائیڈ خود اپ ڈیٹ ہو جائے گی۔</string>
+    <string name="thumb_hint">کسی بھی سلائیڈ پر ٹیپ کر کے اسے کھولیں۔</string>
+
+    <string name="layout_label">لے آؤٹ</string>
+    <string name="lay_title">عنوان والی</string>
+    <string name="lay_bullets">نکات والی</string>
+    <string name="lay_text">متن والی</string>
+
+    <string name="title_label">سرخی</string>
+    <string name="title_hint">سلائیڈ کی سرخی</string>
+    <string name="body_label">متن / نکات (ہر نکتہ الگ لائن پر)</string>
+    <string name="body_hint">یہاں لکھیں…</string>
+    <string name="hint_title">سرخی بڑی لکھیں، نیچے ذیلی عنوان۔</string>
+    <string name="hint_bullets">ہر نکتہ الگ لائن پر لکھیں۔</string>
+    <string name="hint_text">پیراگراف لکھیں — لمبی سطریں خود چھوٹی ہو جائیں گی۔</string>
+
+    <string name="text_size">متن کا سائز</string>
+    <string name="font_percent">%1$d%%</string>
+    <string name="align_label">ترتیب</string>
+    <string name="align_right">دائیں</string>
+    <string name="align_center">درمیان</string>
+    <string name="align_left">بائیں</string>
+
+    <string name="photo_label">تصویر (اختیاری)</string>
+    <string name="pick_photo">تصویر چنیں</string>
+    <string name="remove_photo">تصویر ہٹائیں</string>
+    <string name="swap_photo">جگہ بدلیں</string>
+
+    <string name="theme_label">تھیم</string>
+    <string name="theme_green">سرکاری سبز</string>
+    <string name="theme_navy">گہرا نیلا</string>
+    <string name="theme_light">صاف سفید</string>
+    <string name="theme_gold">سنہرا سیاہ</string>
+    <string name="theme_teal">ادارتی سبز نیلا</string>
+    <string name="theme_maroon">سرکاری میرون</string>
+    <string name="theme_charcoal">چارکول</string>
+    <string name="theme_academic">تعلیمی نیلا</string>
+
+    <string name="slide_lang_label">سلائیڈ کی زبان / سمت</string>
+    <string name="lang_urdu">اردو (دائیں سے بائیں)</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="lang_urdu_short">اردو</string>
+    <string name="lang_english_short">English</string>
+    <string name="ui_lang_label">ایپ کی زبان</string>
+
+    <string name="saving">محفوظ ہو رہا ہے…</string>
+    <string name="saved">محفوظ ہو گیا — %1$s</string>
+    <string name="save_failed">محفوظ نہیں ہو سکا۔</string>
+    <string name="page_counter">%1$d از %2$d</string>
+
+    <string name="sample_hint">نمونہ ڈیک (ستھرا پنجاب) کے اعداد سرکاری بیانات اور اخبارات (نومبر 2026) سے لیے گئے ہیں۔ ڈیک خودبخود فون میں محفوظ ہوتا رہتا ہے۔</string>
+    <string name="del_confirm">یہ سلائیڈ حذف کر دی جائے؟</string>
+    <string name="sample_confirm">نمونہ ڈیک (ستھرا پنجاب) لوڈ کریں؟ موجودہ ڈیک بدل جائے گا۔</string>
+    <string name="sample_en_confirm">English sample deck (Suthra Punjab) لوڈ کریں؟ موجودہ ڈیک بدل جائے گا۔</string>
+    <string name="new_confirm">نیا خالی ڈیک بنائیں؟ موجودہ ڈیک بدل جائے گا۔</string>
+    <string name="sample_deck">نمونہ ڈیک لوڈ کریں</string>
+    <string name="sample_en_deck">English Sample</string>
+    <string name="new_deck">نیا ڈیک</string>
+    <string name="new_deck_title">نیا ڈیک</string>
+    <string name="new_slide_title">نئی سرخی</string>
+    <string name="new_slide_body">پہلا نکتہ\nدوسرا نکتہ</string>
+
+    <string name="footer_text">powered by TECHTONICPK (03200989317)</string>
+</resources>
